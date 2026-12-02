@@ -123,6 +123,7 @@ jobs:
           name: convert-macOS
           path: staging/convert-macOS.zip
           if-no-files-found: error
+          retention-days: 7
 
   build-windows:
     name: build-windows-x64
@@ -186,6 +187,7 @@ jobs:
           name: convert-Windows
           path: staging/*.exe
           if-no-files-found: error
+          retention-days: 7
 
   release:
     name: publish (unsigned)
